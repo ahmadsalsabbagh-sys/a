@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نَفَس شبابي — مبادرة للشباب</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body {
+  font-family: 'Cairo', sans-serif;
+  margin: 0; padding: 0;
+  background: linear-gradient(to top, rgba(0,0,50,0.6), rgba(0,0,80,0.7)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+
+/* Glass sections */
+.glass-section {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(20px);
+  border-radius: 25px;
+  padding: 40px;
+  margin: 30px auto;
+  width: 90%;
+  max-width:1000px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.glass-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+.icon-wrapper {
+  width: 80px; height: 80px;
+  margin: 0 auto 20px auto;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 50%;
+  display: flex; justify-content:center; align-items:center;
+  font-size:2rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.icon-wrapper:hover {
+  transform: scale(1.2) rotate(10deg);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  background: rgba(255,255,255,0.35);
+}
+
+h2 { text-align:center; margin-bottom:20px; }
+ul { list-style:none; padding:0; }
+ul li { margin-bottom:10px; font-size:1.1rem; }
+a { color:#fff; text-decoration:none; transition: color 0.3s ease; }
+a:hover { color:#ff6b81; }
+
+.faq-item { margin-bottom:20px; cursor:pointer; }
+.faq-item h3 { margin:0; font-weight:bold; transition: color 0.3s ease; }
+.faq-item h3:hover { color: #ff6b81; }
+
+footer {
+  text-align:center;
+  padding:20px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  margin-top:40px;
+}
+
+.fade-in { opacity:0; transform: translateY(20px); animation: fadeIn 1s forwards; }
+@keyframes fadeIn { to { opacity:1; transform: translateY(0); } }
+
+@media screen and (max-width:768px){
+  .glass-section { padding:30px 15px; }
+  .icon-wrapper { width:60px; height:60px; font-size:1.5rem; }
+  ul li { font-size:1rem; }
+}
+
+.team-icons {
+  display:flex; justify-content:space-around; flex-wrap:wrap; margin-top:20px;
+}
+.team-member {
+  width:100px; height:100px; display:flex; flex-direction:column; align-items:center; margin:15px;
+  cursor:pointer; transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.team-member:hover { transform: scale(1.2); box-shadow:0 10px 30px rgba(0,0,0,0.5); }
+.team-member-icon {
+  width:80px; height:80px; border-radius:50%; background:rgba(255,255,255,0.2); backdrop-filter:blur(10px);
+  display:flex; justify-content:center; align-items:center; font-size:2rem; margin-bottom:5px;
+}
+</style>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<header class="hero">
+  <div class="overlay" style="text-align:center; padding:100px 20px;">
+    <h1>نَفَس شبابي 🌿</h1>
+    <p>مبادرة شبابية من القلب للقلب، مساحة للشباب يتشاركوا ويتعلموا ويدعموا بعض.</p>
+    <a href="#about" style="display:inline-block; padding:10px 20px; background:#ff6b81; color:#fff; border-radius:20px; margin-top:20px;">اعرف أكثر عن نَفَس شبابي</a>
+  </div>
+</header>
+
+<section id="about" class="glass-section">
+  <div class="icon-wrapper" onclick="playClickSound()">🌱</div>
+  <h2>🌱 من نحن</h2>
+  <p>منؤمن إنّ التغيير بيبدأ من وعي صغير وبيكبر مع المشاركة. هدفنا نخلق مساحة آمنة للشباب بالأردن، نساعدهم يطوّروا مهاراتهم، وندعمهم يحققوا توازن نفسي واجتماعي وصحي.</p>
+</section>
+
+<section id="activities" class="glass-section">
+  <div class="icon-wrapper" onclick="playClickSound()">💪</div>
+  <h2>💪 شو عملنا لليوم</h2>
+  <ul>
+    <li>ورشات توعوية عن الصحة النفسية والمهارات الحياتية.</li>
+    <li>فعاليات ودورات عن التغذية، إدارة الغضب، والذكاء العاطفي.</li>
+    <li>بناء شبكة دعم شبابية من خلال منصة نحن ومؤسسات محلية.</li>
+    <li>تعاون مع مختصين لتقديم محتوى ودعم فعّال للشباب.</li>
+  </ul>
+</section>
+
+<section id="workshops" class="glass-section">
+  <div class="icon-wrapper" onclick="playClickSound()">🎓</div>
+  <h2>🎓 ورشات نَفَس شبابي</h2>
+  <ul>
+    <li>🧠 الصحة النفسية</li>
+    <li>🤝 العلاقة بين الصحة النفسية والجسدية</li>
+    <li>📱 تأثير السوشال ميديا على صحتنا النفسية</li>
+    <li>🌈 رحلة لفهم التوحّد</li>
+    <li>🐾 الحيوانات الأليفة وصحتنا النفسية</li>
+    <li>💔 الصدمات النفسية</li>
+    <li>✨ رحلة مع نَفَس شبابي</li>
+    <li>💬 تعرفوا علينا – مبادرة نَفَس شبابي</li>
+    <li>🔍 الفرق بين الغَزَلِة والتوحّد</li>
+    <li>🥗 التغذية والصحة النفسية</li>
+    <li>💡 الذكاء العاطفي</li>
+  </ul>
+</section>
+
+<section id="team" class="glass-section">
+  <div class="icon-wrapper" onclick="playClickSound()">👥</div>
+  <h2>👥 فريقنا</h2>
+  <div class="team-icons">
+    <div class="team-member" onclick="playClickSound()">
+      <div class="team-member-icon">🧑‍💼</div>
+      <span>أحمد</span>
+    </div>
+    <div class="team-member" onclick="playClickSound()">
+      <div class="team-member-icon">👩‍💼</div>
+      <span>نورس</span>
+    </div>
+    <div class="team-member" onclick="playClickSound()">
+      <div class="team-member-icon">👩‍💻</div>
+      <span>أماني</span>
+    </div>
+    <div class="team-member" onclick="playClickSound()">
+      <div class="team-member-icon">👩‍🔬</div>
+      <span>مرح</span>
+    </div>
+    <div class="team-member" onclick="playClickSound()">
+      <div class="team-member-icon">👩‍🎓</div>
+      <span>فاطمة</span>
+    </div>
+    <div class="team-member" onclick="playClickSound()">
+      <div class="team-member-icon">👩‍🏫</div>
+      <span>ياسمين</span>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="glass-section">
+  <div class="icon-wrapper" onclick="playClickSound()">❓</div>
+  <h2>❓ الأسئلة الشائعة</h2>
+  <div class="faq-item">
+    <h3>كيف يقدر الشباب يشارك مع نَفَس شبابي؟</h3>
+    <p>يمكنهم حضور الورش أونلاين أو المشاركة بالورش الوجاهية.</p>
+  </div>
+  <div class="faq-item">
+    <h3>كيف أقدر أكون متطوع أو مدرب؟</h3>
+    <p>تواصل معنا على: 📱 0791036401</p>
+  </div>
+  <div class="faq-item">
+    <h3>هل الورش مجانية؟</h3>
+    <p>نعم، جميع ورشات نَفَس شبابي مجانية وتقدم بشكل تطوعي.</p>
+  </div>
+  <div class="faq-item">
+    <h3>كيف أقدر أتابع أخبار الورش والفعاليات القادمة؟</h3>
+    <p>تابعنا على إنستغرام <a href="https://www.instagram.com/nafas.shababi" target="_blank">@nafas.shababi</a> أو انضم لقروب واتساب <a href="https://chat.whatsapp.com/L55BbojXqZSDTSoKtJ9Dbc" target="_blank">اضغط هنا</a>.</p>
+  </div>
+</section>
+
+<section id="contact" class="glass-section">
+  <div class="icon-wrapper" onclick="playClickSound()">📞</div>
+  <h2>📞 تواصل معنا</h2>
+  <ul class="contact-list">
+    <li>📱 هاتف: 0791036401</li>
+    <li>📧 بريد إلكتروني: <a href="mailto:Nafasshababy@gmail.com">Nafasshababy@gmail.com</a></li>
+    <li>📷 إنستغرام: <a href="https://www.instagram.com/nafas.shababi" target="_blank">@nafas.shababi</a></li>
+    <li>💬 واتساب: <a href="https://chat.whatsapp.com/L55BbojXqZSDTSoKtJ9Dbc" target="_blank">اضغط هنا</a></li>
+  </ul>
+</section>
+
+<footer><p>© 2025 نَفَس شبابي. كل الحقوق محفوظة.</p></footer>
+
+<audio id="click-sound" src="https://freesound.org/data/previews/256/256113_3263906-lq.mp3"></audio>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script>
+// Particles.js background (bubbles + cloud effect)
+particlesJS('particles-js', {
+  "particles": {
+    "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+    "color": { "value": "#ffffff" },
+    "shape": { "type": "circle" },
+    "opacity": { "value": 0.3, "random": true },
+    "size": { "value": 4, "random": true },
+    "line_linked": { "enable": false },
+    "move": { "enable": true, "speed":2, "direction":"top", "random":true, "straight":false }
+  },
+  "interactivity": {
+    "detect_on": "canvas",
+    "events": { "onhover": { "enable": true, "mode":"repulse" }, "onclick": { "enable": true, "mode":"push" } },
+    "modes": { "repulse": { "distance":100 }, "push": { "particles_nb":4 } }
+  },
+  "retina_detect": true
+});
+
+// FAQ interactive
+const faqItems = document.querySelectorAll('.faq-item');
+faqItems.forEach(item => {
+  item.addEventListener('click', () => {
+    const open = item.classList.contains('open');
+    faqItems.forEach(i => i.classList.remove('open'));
+    if(!open) item.classList.add('open');
+  });
+});
+
+// Scroll reveal
+const sections = document.querySelectorAll('.glass-section');
+const revealOnScroll = () => {
+  const windowHeight = window.innerHeight;
+  sections.forEach(section => {
+    const sectionTop = section.getBoundingClientRect().top;
+    if(sectionTop < windowHeight - 100) section.classList.add('fade-in');
+  });
+}
+window.addEventListener('scroll', revealOnScroll);
+window.addEventListener('load', revealOnScroll);
+
+// Click sound effect
+function playClickSound() {
+  const sound = document.getElementById('click-sound');
+  sound.currentTime = 0;
+  sound.play();
+}
+</script>
+
+</body>
+</html>
